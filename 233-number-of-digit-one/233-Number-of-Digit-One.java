@@ -7,6 +7,6 @@ class Solution {
             m*=10;
             n/=10;
         }
-        returun ones;
+        return ones;
     }
 }

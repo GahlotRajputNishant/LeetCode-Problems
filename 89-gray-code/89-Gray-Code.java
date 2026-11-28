@@ -1,10 +1,9 @@
 class Solution {
     public List<Integer> grayCode(int n) {
-        int b=0;
-        while(n>0){
-            b^=n;
-            n>>=1;
+        ArrayList<Integer> ans=new ArrayList<>();
+        for(int i=0; i<(1<<n); i++){
+            ans.add(i^(i>>1));
         }
-        return n;
+        return ans;
     }
 }
